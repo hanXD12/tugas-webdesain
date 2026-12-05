@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RuangBaca, toko buku independen dan katalog buku pilihan.">
+<title>Katalog Buku | RuangBaca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-icon">R</span><span>ruangbaca<small>INDEPENDENT BOOKSTORE</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+<nav class="main-nav" id="mainNav">
+<a href="index.html" class="">Beranda</a><a href="katalog.html" class="active">Katalog Buku</a><a href="tentang.html" class="">Tentang</a>
+<a class="nav-wishlist" href="wishlist.html">Wishlist <span id="wishlistCount">0</span></a>
+<button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">◐</button>
+</nav></header>
+<main class="page-shell"><div class="page-intro"><span class="eyebrow">RAK PILIHAN</span><h1>Katalog <em>buku.</em></h1><p>Jelajahi cerita, pengetahuan, dan gagasan dari penulis pilihan.</p></div>
+<form class="filter-bar" id="filterForm"><input type="search" id="searchInput" placeholder="Cari judul atau penulis..."><select id="categorySelect" aria-label="Pilih kategori"><option>Semua</option><option>Fiksi</option><option>Sastra</option><option>Cerita Pendek</option><option>Pengembangan Diri</option></select><button class="button button-dark" type="submit">Cari buku</button><button class="text-link" id="resetFilter" type="button">Reset</button></form>
+<p class="result-count" id="resultCount"></p><div class="book-grid" id="catalogBooks"></div><div class="empty-state" id="noBooks" hidden><h2>Buku belum ditemukan.</h2><p>Coba kata kunci atau kategori lain.</p></div></main><footer class="site-footer">
+<div><a class="brand footer-brand" href="index.html"><span class="brand-icon">R</span><span>ruangbaca<small>INDEPENDENT BOOKSTORE</small></span></a><p>Merawat rasa ingin tahu, satu buku pada satu waktu.</p></div>
+<div class="footer-links"><a href="katalog.html">Katalog</a><a href="wishlist.html">Wishlist</a><a href="tentang.html">Kontak</a></div>
+<small class="copyright">© <span id="year"></span> RuangBaca. Dibuat untuk proyek desain web.</small></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/main.js"></script></body></html>
