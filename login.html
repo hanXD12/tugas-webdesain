@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Login Perpus.org - Perpustakaan Online Gratis">
+
+    <title>Login | Perpus.org</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/account.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">📖</span>
+            <span class="brand-name">
+                Perpus.org
+                <small>PERPUSTAKAAN ONLINE GRATIS</small>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Beranda</a>
+            <a href="katalog.html">Katalog Buku</a>
+            <a href="paket.html">Paket</a>
+        </nav>
+
+        <a href="index.html" class="header-login">
+            Kembali
+        </a>
+
+    </header>
+
+    <!-- MAIN -->
+
+<main class="page-shell account-shell">
+    <section class="account-card">
+
+        <span class="eyebrow">SELAMAT DATANG DI PERPUS.ORG</span>
+
+        <h1>Masuk ke <em>Perpus.org.</em></h1>
+
+        <p class="account-lead">
+            Masuk untuk menyimpan buku favorit dan menikmati
+            pengalaman membaca yang lebih personal.
+        </p>
+
+        <!-- FORM LOGIN -->
+        <form id="loginForm" class="account-form">
+
+            <label>
+                Email
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="nama@email.com"
+                    autocomplete="email"
+                    required>
+            </label>
+
+            <label>
+                Password
+
+                <div class="password-wrapper">
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        name="password"
+                        placeholder="Masukkan password"
+                        minlength="6"
+                        autocomplete="current-password"
+                        required>
+
+                    <button type="button"
+                        id="togglePassword"
+                        class="password-toggle">
+                        Lihat
+                    </button>
+                </div>
+            </label>
+
+            <!-- KEKUATAN PASSWORD -->
+            <div class="password-strength">
+                <div id="strengthBar"></div>
+                <small id="strengthText">Kekuatan password</small>
+            </div>
+
+            <!-- INGAT EMAIL -->
+            <div class="login-options">
+                <label class="remember-option">
+                    <input type="checkbox" id="rememberMe">
+                    Ingat email saya
+                </label>
+
+                <button type="button" id="forgotPassword"
+                    class="forgot-link">
+                    Lupa password?
+                </button>
+            </div>
+
+            <button class="button button-dark" type="submit">
+                Masuk Sekarang
+            </button>
+
+            <p id="loginFeedback"
+                class="account-feedback"
+                role="status"
+                aria-live="polite">
+            </p>
+
+        </form>
+
+        <!-- INFORMASI AKUN -->
+        <div id="accountProfile" class="account-profile" hidden>
+            <div class="profile-icon">👤</div>
+
+            <h2>Login Berhasil!</h2>
+
+            <p>Selamat datang di Perpus.org.</p>
+
+            <p id="profileEmail"></p>
+
+            <a href="katalog.html" class="button button-dark">
+                Mulai Membaca
+            </a>
+
+            <button type="button" id="logoutButton"
+                class="logout-button">
+                Keluar dari Akun
+            </button>
+        </div>
+
+        <a href="index.html" class="back-link">
+            ← Kembali ke Beranda
+        </a>
+
+    </section>
+</main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>
+            © <span id="year"></span>
+            Perpus.org. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/account.js"></script>
+
+</body>
+</html>
